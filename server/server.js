@@ -39,6 +39,9 @@ import preSaveRoutes from "./routes/preSaveRoutes.js";
 //Error Middleware
 import { notFound, errorHandler } from "./middleware/errorMiddleware.js";
 import Ticket from "./models/Tickets.js";
+import { Agent, setGlobalDispatcher } from 'undici';
+
+setGlobalDispatcher(new Agent({ maxHeaderSize: 131072 })); // 128 KB
 dotenv.config();
 
 //Tests
