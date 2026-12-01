@@ -1,4 +1,8 @@
-// server.js
+import "./utils/undici-init.js";
+import "dotenv/config"
+
+
+
 import dotenv from "dotenv";
 import cron from "node-cron";
 
@@ -40,9 +44,8 @@ import preSaveRoutes from "./routes/preSaveRoutes.js";
 import { notFound, errorHandler } from "./middleware/errorMiddleware.js";
 import Ticket from "./models/Tickets.js";
 import { Agent, setGlobalDispatcher } from 'undici';
+// Top of server.js
 
-setGlobalDispatcher(new Agent({ maxHeaderSize: 131072 })); // 128 KB
-dotenv.config();
 
 //Tests
 
