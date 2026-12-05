@@ -151,8 +151,10 @@ const Step1General = ({
       {/* 3. SCHEDULE */}
       <section className={sectionCard}>
         <h2 className="text-xl font-serif text-[#EAE4D5] border-b border-[#B6B09F]/10 pb-4">
-          Release Schedule <span className="text-sm text-[#B6B09F]/80">(Immediate releases take min 5 days)</span>
+          Release Schedule
         </h2>
+        <p className="text-sm text-red-500">If you pick a date less than two weeks away, release will take min 5 days</p>
+        <p className="text-sm text-red-500">If you pick a date on or two weeks away, release will take drop on scheduled date</p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div>
             <label className={labelStyle}>Original Release Date</label>
